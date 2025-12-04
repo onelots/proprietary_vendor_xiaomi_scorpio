@@ -104,8 +104,8 @@ LensInfo : Information of the lens present in the module.
       <FocalLength>4.73</FocalLength>
       <FNumber>2.0</FNumber>
       <TotalFocusDistance>1.9</TotalFocusDistance>
-      <HorizontalViewAngle>64.1</HorizontalViewAngle>
-      <VerticalViewAngle>51.6</VerticalViewAngle>
+      <HorizontalViewAngle>67.3</HorizontalViewAngle>
+      <VerticalViewAngle>53.2</VerticalViewAngle>
       <MinFocusDistance>0.1</MinFocusDistance>
     </LensInfo>
   </CameraModuleConfig>
@@ -129,8 +129,8 @@ LensInfo : Information of the lens present in the module.
       <FocalLength>4.06</FocalLength>
       <FNumber>2.0</FNumber>
       <TotalFocusDistance>1.9</TotalFocusDistance>
-      <HorizontalViewAngle>67.1</HorizontalViewAngle>
-      <VerticalViewAngle>53.1</VerticalViewAngle>
+      <HorizontalViewAngle>67.3</HorizontalViewAngle>
+      <VerticalViewAngle>53.2</VerticalViewAngle>
       <MinFocusDistance>0.1</MinFocusDistance>
     </LensInfo>
   </CameraModuleConfig>
@@ -154,8 +154,8 @@ LensInfo : Information of the lens present in the module.
       <FocalLength>3.99</FocalLength>
       <FNumber>2.0</FNumber>
       <TotalFocusDistance>1.9</TotalFocusDistance>
-      <HorizontalViewAngle>64.1</HorizontalViewAngle>
-      <VerticalViewAngle>51.6</VerticalViewAngle>
+      <HorizontalViewAngle>67.3</HorizontalViewAngle>
+      <VerticalViewAngle>53.2</VerticalViewAngle>
       <MinFocusDistance>0.1</MinFocusDistance>
     </LensInfo>
   </CameraModuleConfig>
